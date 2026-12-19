@@ -14,7 +14,7 @@ The goal is to minimize the maximum load on any machine.
 We show that the optimal competitive ratio is
 
 $$
-\Theta\!\left(\sqrt{\log m}\right).
+\Theta\left(\sqrt{\log m}\right).
 $$
 
 [Im, Kumar, Li, Petety, and Purohit](https://arxiv.org/abs/2405.07949)
